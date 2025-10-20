@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3 uid="ui_scene" type="PackedScene" version="4.0" identifier="UIScene"]
+[ext_resource path="res://scripts/ui_manager.gd" type="Script" id=1]
+[node name="UI" type="Control" index=0]
+[node name="HPBar" type="ProgressBar" parent="."]
+min_value = 0.0
+max_value = 100.0
+value = 100.0
+rect_position = Vector2( 10, 10 )
+rect_size = Vector2( 200, 16 )
+[node name="CoinsLabel" type="Label" parent="."]
+text = "Coins: 0"
+rect_position = Vector2( 10, 34 )
+[node name="XPLabel" type="Label" parent="."]
+text = "XP: 0 / 100"
+rect_position = Vector2( 10, 54 )
+script = ExtResource( 1 )

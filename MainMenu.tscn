@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="main_menu" type="PackedScene" version="4.0" identifier="MainMenu"]
+[ext_resource path="res://scripts/main_menu.gd" type="Script" id=1]
+[node name="MainMenu" type="Control" index=0]
+rect_min_size = Vector2( 600, 400 )
+anchor_right = 1.0
+anchor_bottom = 1.0
+[node name="StartButton" type="Button" parent="."]
+text = "Start Game"
+rect_position = Vector2( 220, 160 )
+rect_size = Vector2( 160, 48 )
+script = ExtResource( 1 )

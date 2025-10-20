@@ -1,0 +1,19 @@
+[gd_scene load_steps=2 format=3 uid="char_select" type="PackedScene" version="4.0" identifier="CharSelect"]
+[ext_resource path="res://scripts/char_select.gd" type="Script" id=1]
+[node name="CharacterSelect" type="Control" index=0]
+[node name="Label" type="Label" parent="."]
+text = "Choose your Class\n(Click one)"
+rect_position = Vector2( 240, 40 )
+[node name="Pick_Swordsman" type="Button" parent="."]
+text = "Swordsman"
+rect_position = Vector2( 200, 120 )
+rect_size = Vector2( 120, 40 )
+[node name="Pick_Archer" type="Button" parent="."]
+text = "Archer"
+rect_position = Vector2( 200, 180 )
+rect_size = Vector2( 120, 40 )
+[node name="Pick_Mage" type="Button" parent="."]
+text = "Mage"
+rect_position = Vector2( 200, 240 )
+rect_size = Vector2( 120, 40 )
+script = ExtResource( 1 )

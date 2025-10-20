@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="enemy_scene" type="PackedScene" version="4.0" identifier="EnemyScene"]
+[ext_resource path="res://scripts/enemy.gd" type="Script" id=1]
+[node name="Enemy" type="CharacterBody2D" index=0]
+script = ExtResource( 1 )
+position = Vector2( 400, 200 )
+[node name="Sprite" type="Sprite2D" parent="."]
+texture = null

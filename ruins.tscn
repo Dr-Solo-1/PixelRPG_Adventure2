@@ -1,0 +1,4 @@
+[gd_scene load_steps=3 format=3 uid="ruins_scene" type="PackedScene" version="4.0" identifier="RuinsScene"]
+[node name="Ruins" type="Node2D" index="0"]
+[node name="TileMap" type="TileMap" parent="."] 
+tileset = null
